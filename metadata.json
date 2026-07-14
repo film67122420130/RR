@@ -1,0 +1,6 @@
+{
+  "name": "Passwordless Auth WebApp",
+  "description": "A passwordless registration and authentication platform using client-side FIDO2/WebAuthn standard, with secure LocalStorage credential persistence and a high-fidelity simulator fallback for preview frames.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
